@@ -6,13 +6,14 @@
 
 # ayush-thakur02.github.io
 
-The portfolio of **Ayush Thakur** — an AI systems lab in one page. It maps twenty public systems across learning, inference, kernels, and metal, from a reverse-mode autodiff tape to a bootable x86_64 kernel.
+The portfolio of **Ayush Thakur** — an AI systems lab in one page. It maps twenty-six public systems across frameworks, learning, inference, kernels, metal, applied ML, and reproducible research, from a reverse-mode autodiff tape to a bootable x86_64 kernel.
 
 **Live:** [ayush-thakur02.github.io](https://ayush-thakur02.github.io)
 
 ## What is inside
 
-- A filterable atlas of 20 repositories: `eigenvoid`, `transformer-tartarus`, `cache-charon`, `serving-siren`, `kernel-cthulhu`, `cipher-cerberus`, and more.
+- A filterable atlas of 26 repositories: `tensor-tomb`, `train-tempest`, `eigenvoid`, `transformer-tartarus`, `cache-charon`, `kernel-cthulhu`, `LCM-LoRA`, `lcp-error-bounds`, and more.
+- Six domains: frameworks, learning, inference, systems, kernels, and field work.
 - A four-layer stack map: foundations → models → runtime → metal.
 - Research and systems background, with résumé, ORCID, LinkedIn, and contact links.
 - Hand-written HTML, CSS, and JavaScript. One page, one stylesheet, one script, no build step.

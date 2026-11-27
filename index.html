@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#05070a" />
   <title>Ayush Thakur — AI Systems & Research Engineering</title>
-  <meta name="description" content="Ayush Thakur builds AI systems from first principles: autodiff, sequence models, inference runtimes, kernels, storage, and a small x86_64 operating system." />
+  <meta name="description" content="Ayush Thakur builds AI systems from first principles: framework kits, autodiff, sequence models, inference runtimes, kernels, storage, research, and a small x86_64 operating system." />
   <meta property="og:title" content="Ayush Thakur — AI Systems & Research Engineering" />
-  <meta property="og:description" content="Twenty public systems across learning, inference, kernels, and metal. No ML frameworks. Documented limits." />
+  <meta property="og:description" content="Twenty-six public systems: twenty-two dependency-free systems and framework kits, plus four applied/research repositories. Documented limits." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ayush-thakur02.github.io/" />
   <link rel="icon" href="assets/MyIcon/MyIcon.png" />
@@ -47,17 +47,17 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="pulse-dot"></span> Independent AI systems lab / 2026</p>
         <h1 id="hero-title">I build the <em>stack</em><br />beneath intelligence.</h1>
-        <p class="hero-lede">Autodiff tapes, sequence models, paged caches, speculative decoders, quantized kernels, checkpoint formats, a linker, a filesystem — and a small operating system. All authored from first principles.</p>
+        <p class="hero-lede">Autodiff tapes, framework kits, sequence models, paged caches, speculative decoders, quantized kernels, checkpoint formats, a linker, a filesystem — and a small operating system. All authored from first principles.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#systems">Enter the atlas <span aria-hidden="true">↓</span></a>
           <a class="btn btn-ghost" href="assets/Ayush%20Resume.pdf" target="_blank" rel="noreferrer">Résumé <span aria-hidden="true">↗</span></a>
         </div>
         <dl class="hero-stats">
-          <div><dt>20</dt><dd>public systems</dd></div>
-          <div><dt>04</dt><dd>stack layers</dd></div>
-          <div><dt>03</dt><dd>core languages</dd></div>
+          <div><dt>26</dt><dd>public systems</dd></div>
+          <div><dt>06</dt><dd>domains</dd></div>
+          <div><dt>04</dt><dd>languages</dd></div>
         </dl>
-        <p class="hero-note">Rust · C · x86_64 assembly <span>/</span> no ML frameworks <span>/</span> documented limits</p>
+        <p class="hero-note">Rust · C · Python · x86_64 assembly <span>/</span> 22 from scratch <span>/</span> 04 applied + research</p>
       </div>
 
       <div class="hero-visual" aria-hidden="true">
@@ -74,15 +74,15 @@
           <div class="portrait-top"><span>SYSTEMS</span><span>RESEARCH</span></div>
           <div class="portrait-bottom"><span>AYUSH THAKUR</span><span>AT / 2026</span></div>
         </div>
-        <div class="floating-tag tag-a"><span>20</span> REPOS</div>
-        <div class="floating-tag tag-b"><span>0</span> ML FRAMEWORKS</div>
+        <div class="floating-tag tag-a"><span>26</span> REPOS</div>
+        <div class="floating-tag tag-b"><span>22</span> FROM SCRATCH</div>
       </div>
     </section>
 
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
-        <span>REVERSE-MODE AUTODIFF</span><span>CART + RANDOM FORESTS</span><span>FORWARD-BACKWARD</span><span>SMO / KKT</span><span>CAUSAL ATTENTION</span><span>BYTE-LEVEL BPE</span><span>TOP-P / MIROSTAT</span><span>PAGED KV CACHE</span><span>SPECULATIVE DECODE</span><span>INT8 / INT4</span><span>DYNAMIC BATCHING</span><span>RADIX-2 FFT</span><span>ELF64 LINKER</span><span>LOG-STRUCTURED FS</span><span>AES-GCM</span><span>X86_64 KERNEL</span>
-        <span>REVERSE-MODE AUTODIFF</span><span>CART + RANDOM FORESTS</span><span>FORWARD-BACKWARD</span><span>SMO / KKT</span><span>CAUSAL ATTENTION</span><span>BYTE-LEVEL BPE</span><span>TOP-P / MIROSTAT</span><span>PAGED KV CACHE</span><span>SPECULATIVE DECODE</span><span>INT8 / INT4</span><span>DYNAMIC BATCHING</span><span>RADIX-2 FFT</span><span>ELF64 LINKER</span><span>LOG-STRUCTURED FS</span><span>AES-GCM</span><span>X86_64 KERNEL</span>
+        <span>REVERSE-MODE AUTODIFF</span><span>TENSOR + AUTOGRAD</span><span>TRAINING RUNTIMES</span><span>CART + RANDOM FORESTS</span><span>FORWARD-BACKWARD</span><span>SMO / KKT</span><span>CAUSAL ATTENTION</span><span>BYTE-LEVEL BPE</span><span>TOP-P / MIROSTAT</span><span>PAGED KV CACHE</span><span>SPECULATIVE DECODE</span><span>INT8 / INT4</span><span>DYNAMIC BATCHING</span><span>RADIX-2 FFT</span><span>ELF64 LINKER</span><span>LOG-STRUCTURED FS</span><span>AES-GCM</span><span>X86_64 KERNEL</span><span>YOLOV4 TRACKING</span><span>LCP BOUNDS</span><span>PRIME WINDOWS</span>
+        <span>REVERSE-MODE AUTODIFF</span><span>TENSOR + AUTOGRAD</span><span>TRAINING RUNTIMES</span><span>CART + RANDOM FORESTS</span><span>FORWARD-BACKWARD</span><span>SMO / KKT</span><span>CAUSAL ATTENTION</span><span>BYTE-LEVEL BPE</span><span>TOP-P / MIROSTAT</span><span>PAGED KV CACHE</span><span>SPECULATIVE DECODE</span><span>INT8 / INT4</span><span>DYNAMIC BATCHING</span><span>RADIX-2 FFT</span><span>ELF64 LINKER</span><span>LOG-STRUCTURED FS</span><span>AES-GCM</span><span>X86_64 KERNEL</span><span>YOLOV4 TRACKING</span><span>LCP BOUNDS</span><span>PRIME WINDOWS</span>
       </div>
     </div>
 
@@ -90,18 +90,20 @@
       <div class="section-head">
         <div>
           <p class="kicker">01 / System atlas</p>
-          <h2 id="systems-title">Twenty machines.<br /><em>One obsession.</em></h2>
+          <h2 id="systems-title">Twenty-six machines.<br /><em>One obsession.</em></h2>
         </div>
-        <p class="section-note">Each repository is a mechanism, not a wrapper: an algorithm, a runtime, or a piece of the machine, shipped with tests, benchmarks, design notes, and boundaries.</p>
+        <p class="section-note">Six domains, one standard: an algorithm, a runtime, a framework kit, or a piece of the machine, shipped with tests, benchmarks, design notes, and boundaries.</p>
       </div>
 
       <div class="filter-bar" role="group" aria-label="Filter systems">
-        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All <span>20</span></button>
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All <span>26</span></button>
+        <button class="filter-btn" type="button" data-filter="frameworks" aria-pressed="false">Frameworks <span>02</span></button>
         <button class="filter-btn" type="button" data-filter="learning" aria-pressed="false">Learning <span>09</span></button>
         <button class="filter-btn" type="button" data-filter="inference" aria-pressed="false">Inference <span>04</span></button>
         <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems <span>05</span></button>
         <button class="filter-btn" type="button" data-filter="kernels" aria-pressed="false">Kernels <span>02</span></button>
-        <span class="showing" id="showing" aria-live="polite">20 / 20</span>
+        <button class="filter-btn" type="button" data-filter="field" aria-pressed="false">Field work <span>04</span></button>
+        <span class="showing" id="showing" aria-live="polite">26 / 26</span>
       </div>
 
       <div class="project-grid" id="project-grid">
@@ -244,6 +246,48 @@
           <p>Radix-2 and Bluestein FFT, convolution, and deterministic signal generators.</p>
           <div class="card-foot"><span class="stack-pill">C</span><span class="card-signal">FFT / convolution</span></div>
         </article>
+
+        <article class="project-card reveal" data-domain="frameworks">
+          <div class="card-head"><span class="card-index">21</span><span class="card-domain">Frameworks</span><a class="card-arrow" href="https://github.com/ayush-thakur02/tensor-tomb" target="_blank" rel="noreferrer" aria-label="Open tensor-tomb on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/tensor-tomb" target="_blank" rel="noreferrer">tensor-tomb</a></h3>
+          <p>Dependency-free tensors, matmul, stable softmax, serialization, and a reverse-mode autograd tape.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">autograd / tensors</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="frameworks">
+          <div class="card-head"><span class="card-index">22</span><span class="card-domain">Frameworks</span><a class="card-arrow" href="https://github.com/ayush-thakur02/train-tempest" target="_blank" rel="noreferrer" aria-label="Open train-tempest on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/train-tempest" target="_blank" rel="noreferrer">train-tempest</a></h3>
+          <p>Validated datasets, deterministic batching, optimizers, metrics, atomic checkpoints, and a generic trainer.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">training / experiments</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="field">
+          <div class="card-head"><span class="card-index">23</span><span class="card-domain">Applied</span><a class="card-arrow" href="https://github.com/ayush-thakur02/LCM-LoRA" target="_blank" rel="noreferrer" aria-label="Open LCM-LoRA on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/LCM-LoRA" target="_blank" rel="noreferrer">LCM-LoRA</a></h3>
+          <p>A Colab workflow for few-step image generation with matched SDXL, SD1.5, and SSD-1B LCM adapters.</p>
+          <div class="card-foot"><span class="stack-pill">Python</span><span class="card-signal">generative / Colab</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="field">
+          <div class="card-head"><span class="card-index">24</span><span class="card-domain">Applied</span><a class="card-arrow" href="https://github.com/ayush-thakur02/object-tracking-opencv" target="_blank" rel="noreferrer" aria-label="Open object-tracking-opencv on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/object-tracking-opencv" target="_blank" rel="noreferrer">object-tracking-opencv</a></h3>
+          <p>YOLOv4 detection plus a greedy centroid tracker with CPU/CUDA paths and annotated video output.</p>
+          <div class="card-foot"><span class="stack-pill">Python</span><span class="card-signal">vision / tracking</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="field">
+          <div class="card-head"><span class="card-index">25</span><span class="card-domain">Research</span><a class="card-arrow" href="https://github.com/ayush-thakur02/lcp-error-bounds" target="_blank" rel="noreferrer" aria-label="Open lcp-error-bounds on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/lcp-error-bounds" target="_blank" rel="noreferrer">lcp-error-bounds</a></h3>
+          <p>Certified max-norm bounds for H-matrix inverses, monotone refinement, and LCP majorants.</p>
+          <div class="card-foot"><span class="stack-pill">Python</span><span class="card-signal">numerics / proofs</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="field">
+          <div class="card-head"><span class="card-index">26</span><span class="card-domain">Research</span><a class="card-arrow" href="https://github.com/ayush-thakur02/prime-window-sums" target="_blank" rel="noreferrer" aria-label="Open prime-window-sums on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/prime-window-sums" target="_blank" rel="noreferrer">prime-window-sums</a></h3>
+          <p>Reproducible prime-window experiments, exact record scans, SymPy audits, and versioned datasets.</p>
+          <div class="card-foot"><span class="stack-pill">Python</span><span class="card-signal">primes / reproducibility</span></div>
+        </article>
       </div>
     </section>
 
@@ -253,7 +297,7 @@
           <p class="kicker">02 / The machine</p>
           <h2 id="layers-title">From a gradient<br /><em>to a page table.</em></h2>
         </div>
-        <p class="section-note">A stack map. The projects are deliberately distributed across four layers so the same person can argue about a loss surface, a cache line, and a GDT descriptor.</p>
+        <p class="section-note">A stack map. The framework kits sit across these layers; the rest of the projects are deliberately distributed across four layers so the same person can argue about a loss surface, a cache line, and a GDT descriptor.</p>
       </div>
 
       <div class="stack-map">
@@ -289,7 +333,7 @@
         <p class="kicker">03 / Who is behind the lab</p>
         <h2 id="about-title">Researcher by training.<br /><em>Systems engineer by appetite.</em></h2>
         <p>I'm Ayush Thakur, founder of Reconfigure, an AI/ML researcher, and a builder of low-level systems. My work moves between papers and primitives: sequence models, inference runtimes, kernels, storage formats, and the occasional operating system.</p>
-        <p>The through-line is simple: understand the layer below. That is why this portfolio includes an autodiff tape and a bootloader, a sampling library and a filesystem, a transformer and an ELF linker.</p>
+        <p>The through-line is simple: understand the layer below. That is why this portfolio includes an autodiff tape and a bootloader, framework kits and a filesystem, a transformer and an ELF linker, plus applied ML and reproducible research repos.</p>
         <div class="fact-grid">
           <div class="fact"><strong>Founder &amp; CEO</strong><span>Reconfigure</span></div>
           <div class="fact"><strong>25+ publications</strong><span>IEEE · Scopus · international venues</span></div>

@@ -12,6 +12,7 @@
   --cyan: #67e8f9;
   --rose: #ff8fa3;
   --violet: #b7a0ff;
+  --mint: #9ff0c5;
   --amber: #ffc46b;
   --sans: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
   --serif: "Instrument Serif", Georgia, serif;
@@ -775,6 +776,8 @@ button {
 .project-card[data-domain="inference"] { --accent: var(--cyan); }
 .project-card[data-domain="systems"] { --accent: var(--rose); }
 .project-card[data-domain="kernels"] { --accent: var(--amber); }
+.project-card[data-domain="frameworks"] { --accent: var(--violet); }
+.project-card[data-domain="field"] { --accent: var(--mint); }
 
 .project-card::before {
   position: absolute;
