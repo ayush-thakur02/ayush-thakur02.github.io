@@ -1,403 +1,334 @@
-<!-- Author: Github - @ayush-thakur02
-     BioLink: bio.link/ayush_thakur02
-     Gmail: ayush.th2002@gmail.com -->
-
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ayush's Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Ayush Thakur</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Ayush Thakur</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/MyIcon/MyIcon.png" alt="John Doe profile picture" class="circle-crop"/>
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Ayush Thakur</h1>
-        <p class="section__text__p2">Software Developer & AI Researcher</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('assets/Ayush Resume.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='https://bio.link/ayush_thakur02'">
-            Bio Link
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://linkedin.com/in/ayush-thakur02'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/ayush-thakur02'"
-          />
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/MyIcon/MyIcon2.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>2+ years <br />Software Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>Bachelors & Masters in Computer Application</p>
-            </div>
-          </div>
-          <div class="text-container" align="justify">
-            <p>
-              Hello, I'm Ayush Thakur, and I'm delighted to welcome you here. With a passion for pushing the boundaries of technology, I consider myself not just an AI enthusiast, but also a relentless problem solver. My journey in the world of programming has honed my skills in languages like C/C++ and Python, enabling me to craft elegant and efficient solutions. I find true joy in delving into the intricate landscapes of artificial intelligence, where every challenge becomes an opportunity to uncover new horizons and redefine possibilities.
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">My Skills</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>C/C++</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Java</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>DSA</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Linux</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MySQL</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Tools/Framework</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>GNU Bash</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Gradio</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Colab</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Ubuntu</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Dialogflow</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="https://camo.githubusercontent.com/1ad2c47958986ed190cf33bd9eeabe85a9bcdb85e27bfe8e46517cfd6faff87f/68747470733a2f2f692e6962622e636f2f6d3572344667422f646f776e6c6f61642e706e67"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Stable Diffusion XL Terminal</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/ayush-thakur02/stable-diffusion-xl'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://colab.research.google.com/drive/1qwHpJsAW006ZCZCvt-GVA_VUERZvizag?usp=sharing'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="assets/hyprland.jpg"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Hyprland v3 Installer</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/ayush-thakur02/Hyprland-V3'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/ayush-thakur02/Hyprland-V3'"
-              >
-                Setup
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="https://i.ibb.co/tcZXXrL/image.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Stable Diffusion XL WEB</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/ayush-thakur02/stable-diffusion-xl-web'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://colab.research.google.com/drive/1ysuxlib8Dg4LQ9YbQ7GjvSFn97nA0rWv?usp=sharing'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:ayush.th2002@gmail.com">ayush.th2002@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/ayush-thakur02">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#05070a" />
+  <title>Ayush Thakur — AI Systems & Research Engineering</title>
+  <meta name="description" content="Ayush Thakur builds AI systems from first principles: autodiff, sequence models, inference runtimes, kernels, storage, and a small x86_64 operating system." />
+  <meta property="og:title" content="Ayush Thakur — AI Systems & Research Engineering" />
+  <meta property="og:description" content="Twenty public systems across learning, inference, kernels, and metal. No ML frameworks. Documented limits." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ayush-thakur02.github.io/" />
+  <link rel="icon" href="assets/MyIcon/MyIcon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Ayush Thakur, home">
+        <span class="brand-mark">AT</span>
+        <span class="brand-text">Ayush Thakur<small>AI SYSTEMS LAB</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#systems">Systems</a>
+        <a href="#layers">Layers</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <p>Copyright &#169; 2023 Ayush Thakur. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+      <div class="header-actions">
+        <a class="header-cta" href="https://github.com/ayush-thakur02" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> Independent AI systems lab / 2026</p>
+        <h1 id="hero-title">I build the <em>stack</em><br />beneath intelligence.</h1>
+        <p class="hero-lede">Autodiff tapes, sequence models, paged caches, speculative decoders, quantized kernels, checkpoint formats, a linker, a filesystem — and a small operating system. All authored from first principles.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#systems">Enter the atlas <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="assets/Ayush%20Resume.pdf" target="_blank" rel="noreferrer">Résumé <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>20</dt><dd>public systems</dd></div>
+          <div><dt>04</dt><dd>stack layers</dd></div>
+          <div><dt>03</dt><dd>core languages</dd></div>
+        </dl>
+        <p class="hero-note">Rust · C · x86_64 assembly <span>/</span> no ML frameworks <span>/</span> documented limits</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="orbit orbit-c"></div>
+        <span class="glyph glyph-1">∇</span>
+        <span class="glyph glyph-2">λ</span>
+        <span class="glyph glyph-3">∑</span>
+        <span class="glyph glyph-4">∮</span>
+        <span class="glyph glyph-5">ℵ</span>
+        <div class="portrait-frame">
+          <img src="assets/MyIcon/MyIcon2.png" alt="" />
+          <div class="portrait-top"><span>SYSTEMS</span><span>RESEARCH</span></div>
+          <div class="portrait-bottom"><span>AYUSH THAKUR</span><span>AT / 2026</span></div>
+        </div>
+        <div class="floating-tag tag-a"><span>20</span> REPOS</div>
+        <div class="floating-tag tag-b"><span>0</span> ML FRAMEWORKS</div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>REVERSE-MODE AUTODIFF</span><span>CART + RANDOM FORESTS</span><span>FORWARD-BACKWARD</span><span>SMO / KKT</span><span>CAUSAL ATTENTION</span><span>BYTE-LEVEL BPE</span><span>TOP-P / MIROSTAT</span><span>PAGED KV CACHE</span><span>SPECULATIVE DECODE</span><span>INT8 / INT4</span><span>DYNAMIC BATCHING</span><span>RADIX-2 FFT</span><span>ELF64 LINKER</span><span>LOG-STRUCTURED FS</span><span>AES-GCM</span><span>X86_64 KERNEL</span>
+        <span>REVERSE-MODE AUTODIFF</span><span>CART + RANDOM FORESTS</span><span>FORWARD-BACKWARD</span><span>SMO / KKT</span><span>CAUSAL ATTENTION</span><span>BYTE-LEVEL BPE</span><span>TOP-P / MIROSTAT</span><span>PAGED KV CACHE</span><span>SPECULATIVE DECODE</span><span>INT8 / INT4</span><span>DYNAMIC BATCHING</span><span>RADIX-2 FFT</span><span>ELF64 LINKER</span><span>LOG-STRUCTURED FS</span><span>AES-GCM</span><span>X86_64 KERNEL</span>
+      </div>
+    </div>
+
+    <section class="section" id="systems" aria-labelledby="systems-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">01 / System atlas</p>
+          <h2 id="systems-title">Twenty machines.<br /><em>One obsession.</em></h2>
+        </div>
+        <p class="section-note">Each repository is a mechanism, not a wrapper: an algorithm, a runtime, or a piece of the machine, shipped with tests, benchmarks, design notes, and boundaries.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter systems">
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All <span>20</span></button>
+        <button class="filter-btn" type="button" data-filter="learning" aria-pressed="false">Learning <span>09</span></button>
+        <button class="filter-btn" type="button" data-filter="inference" aria-pressed="false">Inference <span>04</span></button>
+        <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems <span>05</span></button>
+        <button class="filter-btn" type="button" data-filter="kernels" aria-pressed="false">Kernels <span>02</span></button>
+        <span class="showing" id="showing" aria-live="polite">20 / 20</span>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">01</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/eigenvoid" target="_blank" rel="noreferrer" aria-label="Open eigenvoid on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/eigenvoid" target="_blank" rel="noreferrer">eigenvoid</a></h3>
+          <p>A reverse-mode autodiff tape with linear, logistic, softmax models and k-means.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">autodiff / gradients</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">02</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/entropy-hydra" target="_blank" rel="noreferrer" aria-label="Open entropy-hydra on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/entropy-hydra" target="_blank" rel="noreferrer">entropy-hydra</a></h3>
+          <p>CART trees, random forests, OOB error, and deterministic split search in C.</p>
+          <div class="card-foot"><span class="stack-pill">C</span><span class="card-signal">trees / ensembles</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">03</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/markov-chimera" target="_blank" rel="noreferrer" aria-label="Open markov-chimera on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/markov-chimera" target="_blank" rel="noreferrer">markov-chimera</a></h3>
+          <p>Discrete and diagonal-Gaussian HMMs with forward-backward, Viterbi, and Baum-Welch.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">sequences / EM</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">04</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/margin-abyss" target="_blank" rel="noreferrer" aria-label="Open margin-abyss on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/margin-abyss" target="_blank" rel="noreferrer">margin-abyss</a></h3>
+          <p>SMO kernel SVM with KKT diagnostics, a bounded kernel cache, and one-vs-one voting.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">SVM / optimization</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">05</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/transformer-tartarus" target="_blank" rel="noreferrer" aria-label="Open transformer-tartarus on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/transformer-tartarus" target="_blank" rel="noreferrer">transformer-tartarus</a></h3>
+          <p>A causal character transformer with residual paths and a hand-written backward pass.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">attention / AdamW</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">06</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/byte-basilisk" target="_blank" rel="noreferrer" aria-label="Open byte-basilisk on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/byte-basilisk" target="_blank" rel="noreferrer">byte-basilisk</a></h3>
+          <p>Byte-level BPE training, literal special tokens, and lossless vocabulary I/O.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">tokenization</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">07</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/stochastic-specter" target="_blank" rel="noreferrer" aria-label="Open stochastic-specter on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/stochastic-specter" target="_blank" rel="noreferrer">stochastic-specter</a></h3>
+          <p>Decoding from greedy to Mirostat style, with entropy, KL, and chi-square checks.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">sampling / statistics</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">08</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/descent-daemon" target="_blank" rel="noreferrer" aria-label="Open descent-daemon on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/descent-daemon" target="_blank" rel="noreferrer">descent-daemon</a></h3>
+          <p>Optimizers, schedules, convergence tasks, and checkpointed optimizer state.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">optimization</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="learning">
+          <div class="card-head"><span class="card-index">09</span><span class="card-domain">Learning</span><a class="card-arrow" href="https://github.com/ayush-thakur02/monte-carlo-morrigan" target="_blank" rel="noreferrer" aria-label="Open monte-carlo-morrigan on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/monte-carlo-morrigan" target="_blank" rel="noreferrer">monte-carlo-morrigan</a></h3>
+          <p>Metropolis-Hastings and fixed-depth HMC with split R-hat and autocorrelation ESS.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">MCMC / diagnostics</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="inference">
+          <div class="card-head"><span class="card-index">10</span><span class="card-domain">Inference</span><a class="card-arrow" href="https://github.com/ayush-thakur02/cache-charon" target="_blank" rel="noreferrer" aria-label="Open cache-charon on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/cache-charon" target="_blank" rel="noreferrer">cache-charon</a></h3>
+          <p>Paged KV-cache simulation with prefix sharing, refcounts, and eviction policy experiments.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">KV cache / memory</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="inference">
+          <div class="card-head"><span class="card-index">11</span><span class="card-domain">Inference</span><a class="card-arrow" href="https://github.com/ayush-thakur02/speculative-sphinx" target="_blank" rel="noreferrer" aria-label="Open speculative-sphinx on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/speculative-sphinx" target="_blank" rel="noreferrer">speculative-sphinx</a></h3>
+          <p>Speculative decoding with exact linear-chain verification, residual resampling, and tree masks.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">decoding / correctness</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="inference">
+          <div class="card-head"><span class="card-index">12</span><span class="card-domain">Inference</span><a class="card-arrow" href="https://github.com/ayush-thakur02/quantization-quasar" target="_blank" rel="noreferrer" aria-label="Open quantization-quasar on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/quantization-quasar" target="_blank" rel="noreferrer">quantization-quasar</a></h3>
+          <p>int8/int4 quantization, absmax/percentile/MSE calibration, packing, and error metrics.</p>
+          <div class="card-foot"><span class="stack-pill">C</span><span class="card-signal">quantization / GEMM</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="inference">
+          <div class="card-head"><span class="card-index">13</span><span class="card-domain">Inference</span><a class="card-arrow" href="https://github.com/ayush-thakur02/serving-siren" target="_blank" rel="noreferrer" aria-label="Open serving-siren on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/serving-siren" target="_blank" rel="noreferrer">serving-siren</a></h3>
+          <p>Dynamic batching HTTP inference server with metrics, Docker, Kubernetes, and Helm.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">serving / observability</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="systems">
+          <div class="card-head"><span class="card-index">14</span><span class="card-domain">Systems</span><a class="card-arrow" href="https://github.com/ayush-thakur02/kernel-cthulhu" target="_blank" rel="noreferrer" aria-label="Open kernel-cthulhu on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/kernel-cthulhu" target="_blank" rel="noreferrer">kernel-cthulhu</a></h3>
+          <p>QEMU-only x86_64 kernel: boot, paging, interrupts, scheduler, and a serial shell.</p>
+          <div class="card-foot"><span class="stack-pill">C + asm</span><span class="card-signal">boot / metal</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="systems">
+          <div class="card-head"><span class="card-index">15</span><span class="card-domain">Systems</span><a class="card-arrow" href="https://github.com/ayush-thakur02/elf-labyrinth" target="_blank" rel="noreferrer" aria-label="Open elf-labyrinth on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/elf-labyrinth" target="_blank" rel="noreferrer">elf-labyrinth</a></h3>
+          <p>ELF64 object parser, section merger, symbol resolution, relocations, executable writer.</p>
+          <div class="card-foot"><span class="stack-pill">C</span><span class="card-signal">linker / ELF</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="systems">
+          <div class="card-head"><span class="card-index">16</span><span class="card-domain">Systems</span><a class="card-arrow" href="https://github.com/ayush-thakur02/leviathan-log" target="_blank" rel="noreferrer" aria-label="Open leviathan-log on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/leviathan-log" target="_blank" rel="noreferrer">leviathan-log</a></h3>
+          <p>Log-structured filesystem with CRC records, alternating areas, compaction, and fsck.</p>
+          <div class="card-foot"><span class="stack-pill">C</span><span class="card-signal">storage / recovery</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="systems">
+          <div class="card-head"><span class="card-index">17</span><span class="card-domain">Systems</span><a class="card-arrow" href="https://github.com/ayush-thakur02/shard-shoggoth" target="_blank" rel="noreferrer" aria-label="Open shard-shoggoth on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/shard-shoggoth" target="_blank" rel="noreferrer">shard-shoggoth</a></h3>
+          <p>Sharded checkpoints, CRC32C, mmap reads, generation-scoped shards, atomic index swaps.</p>
+          <div class="card-foot"><span class="stack-pill">Rust</span><span class="card-signal">storage / mmap</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="systems">
+          <div class="card-head"><span class="card-index">18</span><span class="card-domain">Systems</span><a class="card-arrow" href="https://github.com/ayush-thakur02/cipher-cerberus" target="_blank" rel="noreferrer" aria-label="Open cipher-cerberus on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/cipher-cerberus" target="_blank" rel="noreferrer">cipher-cerberus</a></h3>
+          <p>Educational AES-128/192/256 and AES-GCM with GHASH and an AES-NI block path.</p>
+          <div class="card-foot"><span class="stack-pill">C + asm</span><span class="card-signal">crypto / GCM</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="kernels">
+          <div class="card-head"><span class="card-index">19</span><span class="card-domain">Kernels</span><a class="card-arrow" href="https://github.com/ayush-thakur02/convolution-wraith" target="_blank" rel="noreferrer" aria-label="Open convolution-wraith on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/convolution-wraith" target="_blank" rel="noreferrer">convolution-wraith</a></h3>
+          <p>CNN tensors, conv/pool/dense backward passes, IDX tooling, and a training CLI.</p>
+          <div class="card-foot"><span class="stack-pill">C</span><span class="card-signal">CNN / kernels</span></div>
+        </article>
+
+        <article class="project-card reveal" data-domain="kernels">
+          <div class="card-head"><span class="card-index">20</span><span class="card-domain">Kernels</span><a class="card-arrow" href="https://github.com/ayush-thakur02/fourier-phantom" target="_blank" rel="noreferrer" aria-label="Open fourier-phantom on GitHub">↗</a></div>
+          <h3><a href="https://github.com/ayush-thakur02/fourier-phantom" target="_blank" rel="noreferrer">fourier-phantom</a></h3>
+          <p>Radix-2 and Bluestein FFT, convolution, and deterministic signal generators.</p>
+          <div class="card-foot"><span class="stack-pill">C</span><span class="card-signal">FFT / convolution</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="layers" aria-labelledby="layers-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">02 / The machine</p>
+          <h2 id="layers-title">From a gradient<br /><em>to a page table.</em></h2>
+        </div>
+        <p class="section-note">A stack map. The projects are deliberately distributed across four layers so the same person can argue about a loss surface, a cache line, and a GDT descriptor.</p>
+      </div>
+
+      <div class="stack-map">
+        <div class="layer-row">
+          <span class="layer-no">L4</span>
+          <div class="layer-title"><h3>Metal</h3><p>Boot, link, persist, encrypt.</p></div>
+          <div class="layer-chips"><span>kernel-cthulhu</span><span>elf-labyrinth</span><span>leviathan-log</span><span>cipher-cerberus</span></div>
+        </div>
+        <div class="layer-row">
+          <span class="layer-no">L3</span>
+          <div class="layer-title"><h3>Runtime</h3><p>Cache, verify, quantize, serve.</p></div>
+          <div class="layer-chips"><span>cache-charon</span><span>speculative-sphinx</span><span>quantization-quasar</span><span>serving-siren</span></div>
+        </div>
+        <div class="layer-row">
+          <span class="layer-no">L2</span>
+          <div class="layer-title"><h3>Models</h3><p>Learn, sequence, sample, optimize.</p></div>
+          <div class="layer-chips"><span>transformer-tartarus</span><span>markov-chimera</span><span>margin-abyss</span><span>entropy-hydra</span><span>byte-basilisk</span><span>stochastic-specter</span><span>descent-daemon</span><span>monte-carlo-morrigan</span></div>
+        </div>
+        <div class="layer-row">
+          <span class="layer-no">L1</span>
+          <div class="layer-title"><h3>Foundations</h3><p>Differentiate, convolve, transform, persist.</p></div>
+          <div class="layer-chips"><span>eigenvoid</span><span>convolution-wraith</span><span>fourier-phantom</span><span>shard-shoggoth</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="about-portrait reveal">
+        <img src="assets/MyIcon/MyIcon2.png" alt="Stylized portrait of Ayush Thakur" />
+        <span class="portrait-caption">RESEARCHER / SYSTEMS ENGINEER</span>
+      </div>
+      <div class="about-copy">
+        <p class="kicker">03 / Who is behind the lab</p>
+        <h2 id="about-title">Researcher by training.<br /><em>Systems engineer by appetite.</em></h2>
+        <p>I'm Ayush Thakur, founder of Reconfigure, an AI/ML researcher, and a builder of low-level systems. My work moves between papers and primitives: sequence models, inference runtimes, kernels, storage formats, and the occasional operating system.</p>
+        <p>The through-line is simple: understand the layer below. That is why this portfolio includes an autodiff tape and a bootloader, a sampling library and a filesystem, a transformer and an ELF linker.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>Founder &amp; CEO</strong><span>Reconfigure</span></div>
+          <div class="fact"><strong>25+ publications</strong><span>IEEE · Scopus · international venues</span></div>
+          <div class="fact"><strong>10+ copyrights</strong><span>plus patents in progress</span></div>
+          <div class="fact"><strong>BCA &amp; MCA</strong><span>Amity University, Noida</span></div>
+        </div>
+        <div class="inline-links">
+          <a href="assets/Ayush%20Resume.pdf" target="_blank" rel="noreferrer">Résumé <span aria-hidden="true">↗</span></a>
+          <a href="https://orcid.org/0009-0001-4883-2071" target="_blank" rel="noreferrer">ORCID <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/ayush-thakur02" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="kicker">04 / Signal</p>
+        <h2 id="contact-title">Have a hard<br /><em>problem?</em></h2>
+        <p class="contact-lede">I'm interested in machine learning systems, inference infrastructure, low-level engineering, and research that refuses to stay theoretical.</p>
+        <a class="contact-email" href="mailto:ayush.th2002@gmail.com">ayush.th2002@gmail.com</a>
+      </div>
+      <div class="contact-links" aria-label="Elsewhere">
+        <a href="https://github.com/ayush-thakur02" target="_blank" rel="noreferrer"><span>GitHub</span><span aria-hidden="true">↗</span></a>
+        <a href="assets/Ayush%20Resume.pdf" target="_blank" rel="noreferrer"><span>Résumé</span><span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/ayush-thakur02" target="_blank" rel="noreferrer"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+        <a href="https://orcid.org/0009-0001-4883-2071" target="_blank" rel="noreferrer"><span>ORCID</span><span aria-hidden="true">↗</span></a>
+        <a href="https://bio.link/ayush_thakur02" target="_blank" rel="noreferrer"><span>Bio.link</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Ayush Thakur / AI systems lab</span>
+      <span>Built with hand-written HTML, CSS, and JavaScript · <span id="year">2026</span></span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
