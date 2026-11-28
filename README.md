@@ -15,7 +15,7 @@ The portfolio of **Ayush Thakur** — an AI systems lab in one page. It maps twe
 - A filterable atlas of 26 repositories: `tensor-tomb`, `train-tempest`, `eigenvoid`, `transformer-tartarus`, `cache-charon`, `kernel-cthulhu`, `LCM-LoRA`, `lcp-error-bounds`, and more.
 - Six domains: frameworks, learning, inference, systems, kernels, and field work.
 - A four-layer stack map: foundations → models → runtime → metal.
-- Research and systems background, with résumé, ORCID, LinkedIn, and contact links.
+- Research and systems background, with LinkedIn, ORCID, and contact links.
 - Hand-written HTML, CSS, and JavaScript. One page, one stylesheet, one script, no build step.
 
 ## Local preview
