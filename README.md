@@ -6,7 +6,7 @@
 
 # ayush-thakur02.github.io
 
-The portfolio of **Ayush Thakur** — an AI systems lab in one page. It maps twenty-six public systems across frameworks, learning, inference, kernels, metal, applied ML, and reproducible research, from a reverse-mode autodiff tape to a bootable x86_64 kernel.
+The portfolio of **Ayush Thakur** — an AI systems lab in one page. It maps twenty-six public systems across six domains — frameworks, learning, inference, systems/metal, kernels, and field work — from a reverse-mode autodiff tape to a bootable x86_64 kernel.
 
 **Live:** [ayush-thakur02.github.io](https://ayush-thakur02.github.io)
 
